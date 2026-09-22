@@ -87,6 +87,15 @@
 
 ---
 
+### Способ 3 — через Greasy Fork
+
+1. Перейдите по ссылке: [PskTweakUi на Greasy Fork](https://greasyfork.org/ru/scripts/592815-psk-tweak-ui)
+2. Нажмите кнопку **«Use by extension»** (Использовать расширением)
+3. Выберите установленный менеджер скриптов (Tampermonkey, Violentmonkey и др.)
+4. Скрипт установится автоматически
+
+---
+
 ### Шаг 3 — проверьте
 
 Откройте [system.fgoupsk.ru](https://system.fgoupsk.ru/student/) — интерфейс должен преобразиться. 
